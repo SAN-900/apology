@@ -6,10 +6,17 @@
 }
 
 @theme inline {
+  --container-padding: 35px;
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 960px;
+  --breakpoint-xl: 1280px;
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
+
+  --color-primary: #f9fafb;
 }
 
 @media (prefers-color-scheme: dark) {
